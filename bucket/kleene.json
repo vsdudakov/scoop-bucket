@@ -1,5 +1,5 @@
 {
-  "version": "1.0.39",
+  "version": "1.0.40",
   "description": "A coding agent in your terminal that also uses your browser",
   "homepage": "https://vsdudakov.github.io/kleene/",
   "license": "Apache-2.0",
@@ -9,9 +9,9 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/vsdudakov/kleene/releases/download/v1.0.39/kleene-v1.0.39-x86_64-pc-windows-msvc.zip",
-      "hash": "52dcd5b336f25739d584877fdd6402114e85f0c7c0e2b645e161828ac118fd7f",
-      "extract_dir": "kleene-v1.0.39-x86_64-pc-windows-msvc"
+      "url": "https://github.com/vsdudakov/kleene/releases/download/v1.0.40/kleene-v1.0.40-x86_64-pc-windows-msvc.zip",
+      "hash": "d6aa6d9a708acef35e3cb5692aea32341775ffa04d0596399a475ff0c9e67525",
+      "extract_dir": "kleene-v1.0.40-x86_64-pc-windows-msvc"
     }
   },
   "bin": "kleene.exe",
